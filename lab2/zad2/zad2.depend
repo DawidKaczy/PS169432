@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1709224332 source:d:\169432\lab2\zad2\main.c
+	<stdio.h>
+	<stdlib.h>
+
