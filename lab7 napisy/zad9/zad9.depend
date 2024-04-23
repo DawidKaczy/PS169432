@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1713872095 source:c:\codeblocksprace\lab7\zad9\main.c
+	<stdio.h>
+	<stdlib.h>
+
