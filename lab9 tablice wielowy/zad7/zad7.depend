@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1715082393 source:c:\codeblocksprace\lab9 tablice wielowy\zad7\main.c
+	<stdio.h>
+	<stdlib.h>
+
