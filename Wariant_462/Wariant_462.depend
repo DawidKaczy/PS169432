@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1716993280 source:c:\codeblocksprace\wariant_462\wariant_462\main.c
+	<stdio.h>
+	<stdlib.h>
+
