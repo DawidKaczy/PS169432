@@ -9,7 +9,7 @@ struct Book{
 struct Book najwiekszaLiczba(struct Book tab[], int n) {
     int wynik = tab[0].page_count;
     for(int i = 0; i < n; i++) {
-        if(tab[i].page_count >= wynik) {
+        if(tab[i].page_count >= tab[wynik].page_count) {
             wynik = i;
         }
     }
